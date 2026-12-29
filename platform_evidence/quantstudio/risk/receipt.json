@@ -1,0 +1,393 @@
+{
+  "scope": "Local QuantStudio web host, exact-version Skill session, QSH form renderer and native bash tool via IPC. No LLM, user-interface click, remote certification, trading or submission.",
+  "runtime": {
+    "application": "@quantskills/dsh-plugin",
+    "version": "0.1.36",
+    "node": "v22.22.1",
+    "dsh": "0.1.2-alpha.2",
+    "source_commit": "51ead510d526644a2ee2d686f765a7d60b94b10b",
+    "hashes": {
+      "lib/index.js": "f761c91419d0a89422a0004ef1a92929dd4d2d5e5c16758654d8b0467d1998c6",
+      "cordis.patch.yml": "b3fb931eba0f4f1165405fdf7ceb6abd005ebbf46a1134dc77a36a995738035d",
+      "packages/quantskills-host/lib/index.js": "18adbad66f574b78cfb2d2d968ba3f495cbaf6fe553998c7434722e04535d018",
+      "packages/quantskills-session/lib/index.js": "7f2b329bb8ac0c489c9ea43f895a5568fc2ccfecf697bdf1ba2a9d0562b91f3a",
+      "packages/ui-quantskills/lib/client.js": "6b0fddb0283850fc6aa622c042bf27fb5b5bc1e871945f36800ad0bff08f760e",
+      "host-bridge.mjs": "fb2846cc1920c3668bfb11c9a84b73a45e982ee61f75068357207db8d69518fa",
+      "verify-studio.mjs": "7112e9e5b675825fffe29f0044d2e40c0544c34eb2868e0503424eca343d3272"
+    }
+  },
+  "web": {
+    "status": 200,
+    "loopback": true,
+    "html": true,
+    "sha256": "81bfd4630608b2a506098a67c57729530f37efd49852185839f153d3596cac04",
+    "results": [
+      {
+        "file": "baseline.csv",
+        "httpStatus": 200,
+        "sha256": "d03fd306c7e4331bef5665fb833cb95547cb7fdfe718a9b1e1c86a5d3f261257"
+      },
+      {
+        "file": "buy_pool.csv",
+        "httpStatus": 200,
+        "sha256": "d1696b2aefac02bb29ce4e12dc0dc6724333efcb313493f5f8749838b2d4d262"
+      },
+      {
+        "file": "change_audit.csv",
+        "httpStatus": 200,
+        "sha256": "bf8400e5be6fc68879197f177d8ede0c7094e90b85e080ff84dd4b34c44e9042"
+      },
+      {
+        "file": "contributions.csv",
+        "httpStatus": 200,
+        "sha256": "08c1b095f25fc7743a0b44c936658f312c83acad830219508cd683ffa4e7e7d4"
+      },
+      {
+        "file": "coverage.csv",
+        "httpStatus": 200,
+        "sha256": "4c1e3e326b821ad02803ce3baf254404a68b4e97d53fb3c6be4bb7a08915c15b"
+      },
+      {
+        "file": "intervals.csv",
+        "httpStatus": 200,
+        "sha256": "0971983bc9d3f7a5ea9288c40cea12fae017b8c0d25f7ef18ef1c74b161545b6"
+      },
+      {
+        "file": "meta.json",
+        "httpStatus": 200,
+        "sha256": "2d9b21888327aaf1d60edc80ebb9642d9281de9b9c0b9d22dd37ce0d3c089474"
+      },
+      {
+        "file": "nav.csv",
+        "httpStatus": 200,
+        "sha256": "60a221820fbb7f8107c695939a865920300e6bea2ab7ca0c40913cda5601cc9e"
+      },
+      {
+        "file": "next_open.csv",
+        "httpStatus": 200,
+        "sha256": "5489394bada51f16facf9ee641eec479a87cb8accb6124b14963e202dff54815"
+      },
+      {
+        "file": "orders.csv",
+        "httpStatus": 200,
+        "sha256": "611bf3310861509ce912b542bc3fd9bad60f9715338224fe9dcd3f0758795ef2"
+      },
+      {
+        "file": "quarterly.csv",
+        "httpStatus": 200,
+        "sha256": "d47350cc6d32fbcaa7e95d5520a07115c071e466e0d940d75706585ed82c4acd"
+      },
+      {
+        "file": "report.html",
+        "httpStatus": 200,
+        "sha256": "96865f492c224964345a6ac867c9924fbb393ca4b256160d08329e87ce8efe1a"
+      },
+      {
+        "file": "report.json",
+        "httpStatus": 200,
+        "sha256": "3c99be3212dc66b4260b05240a669c8791a6de1ceff4bfcf60253ba3257ad37c"
+      },
+      {
+        "file": "report.md",
+        "httpStatus": 200,
+        "sha256": "8d4aed09ce55079c5527a84efe9aadf20cb2b28b75c935760e0326578ba7c133"
+      },
+      {
+        "file": "risk_pool.csv",
+        "httpStatus": 200,
+        "sha256": "1d85803fa9da2f920b88e7852b8ac3d1592b20da14e3c9f9d1e38ca2a0a5a7ee"
+      },
+      {
+        "file": "sources.json",
+        "httpStatus": 200,
+        "sha256": "bc232ebc1728ff17b9a822d0f293e9a602a70afdf7c5cc20c0f605a60acd8005"
+      },
+      {
+        "file": "timing.csv",
+        "httpStatus": 200,
+        "sha256": "998b49288383d65737c8e871b827ae26967289f96a4889c6e181cdf0d80839ce"
+      },
+      {
+        "file": "windows.csv",
+        "httpStatus": 200,
+        "sha256": "80c1389d45e5d734eb34daf70a2b1420c09d14d87a868e23211796febcdab49e"
+      }
+    ]
+  },
+  "ok": true,
+  "started_at": "2026-12-29T19:08:12.474Z",
+  "finished_at": "2026-12-29T19:08:22.771Z",
+  "installed": {
+    "versionId": "skill-fund-quarterly-tracker@5514fe164c8ade73ae249bd93d47c7e6362a2769",
+    "assetId": "skill-fund-quarterly-tracker",
+    "kind": "skill",
+    "repository": "local-authoring:skill-fund-quarterly-tracker",
+    "commit": "5514fe164c8ade73ae249bd93d47c7e6362a2769",
+    "declaration": "SKILL.md",
+    "treeDigest": "sha256:57ab154da0fd1c8160917b8f1caf97dcbfa8ecaf1dfcd64f5ed71b8a24cddd49",
+    "fileCount": 27,
+    "totalBytes": 228220,
+    "installedAt": 1798571292884,
+    "exposure": "skill-registry",
+    "origin": "local-authoring"
+  },
+  "session": {
+    "sessionId": "85f8b5f9-c6a1-473d-864d-d788ac5966a3",
+    "binding": {
+      "assetId": "skill-fund-quarterly-tracker",
+      "versionId": "skill-fund-quarterly-tracker@5514fe164c8ade73ae249bd93d47c7e6362a2769",
+      "commit": "5514fe164c8ade73ae249bd93d47c7e6362a2769",
+      "treeDigest": "sha256:57ab154da0fd1c8160917b8f1caf97dcbfa8ecaf1dfcd64f5ed71b8a24cddd49"
+    },
+    "agentPreset": "standard"
+  },
+  "bindingEvents": [
+    {
+      "type": "quantskills/session-bound",
+      "seq": 3,
+      "time": 1798571292980,
+      "data": {
+        "assetId": "skill-fund-quarterly-tracker",
+        "versionId": "skill-fund-quarterly-tracker@5514fe164c8ade73ae249bd93d47c7e6362a2769",
+        "commit": "5514fe164c8ade73ae249bd93d47c7e6362a2769",
+        "treeDigest": "sha256:57ab154da0fd1c8160917b8f1caf97dcbfa8ecaf1dfcd64f5ed71b8a24cddd49"
+      }
+    }
+  ],
+  "prompt": {
+    "values": {
+      "mode": "daily",
+      "as_of": "2026-10-26",
+      "python": "<PYTHON>",
+      "cache": "<CACHE>",
+      "out": "<OUT>"
+    },
+    "rendered": "请运行公募季报交易跟踪助手。从此会话绑定的 Skill 资源目录调用 scripts/run.py，使用解释器 <PYTHON>，传入 --mode daily --cache <CACHE> --out <OUT>。传入 --as-of 2026-10-26。将目录解析到会话工作区，逐项安全传参。仅读取本次成功输出的 report.json、report.md 和回答问题所需的 CSV，在结果工作台展示 report.html。报出数据日、报告季、下一开盘新增、已过期与缺数。验证模式给出三个窗口的双基准扣费超额、回撤及相对普通新进的变化，说明是否通过。随后单列披露前涨幅、公募重仓覆盖、等 5 或 10 日、次自然年和持仓后遇减仓的探索。区分全池事件与有限资金账户，指出样本量和最影响结果的报告季。减仓只供复核，不下单。",
+    "status": "ready",
+    "versionId": "skill-fund-quarterly-tracker@5514fe164c8ade73ae249bd93d47c7e6362a2769"
+  },
+  "script_hash": "e6f3aae7dae70516d823c3f9eb5c2138fa585a2b5adb397532dd34ffa4d1d5cc",
+  "execution": {
+    "callId": "fe28e9cc-a230-4561-92c4-3f358a121d4d",
+    "tool": "bash",
+    "argv": [
+      "<PYTHON>",
+      "<DSH_HOME>/quantskills/authored/skill-fund-quarterly-tracker/5514fe164c8ade73ae249bd93d47c7e6362a2769/source/scripts/run.py",
+      "--mode",
+      "daily",
+      "--as-of",
+      "2026-10-26",
+      "--cache",
+      "<CACHE>",
+      "--out",
+      "<OUT>"
+    ],
+    "dispatched_at": "2026-12-29T19:08:12.997Z",
+    "finished_at": "2026-12-29T19:08:22.771Z",
+    "observations": [
+      {
+        "phase": "tools/pre-execute",
+        "at": "2026-12-29T19:08:12.997Z",
+        "callId": "fe28e9cc-a230-4561-92c4-3f358a121d4d",
+        "sessionId": "85f8b5f9-c6a1-473d-864d-d788ac5966a3",
+        "tool": "bash"
+      },
+      {
+        "phase": "tools/post-execute",
+        "at": "2026-12-29T19:08:22.771Z",
+        "callId": "fe28e9cc-a230-4561-92c4-3f358a121d4d",
+        "sessionId": "85f8b5f9-c6a1-473d-864d-d788ac5966a3",
+        "tool": "bash",
+        "isError": false
+      }
+    ],
+    "isError": false,
+    "kind": "foreground",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "aborted": false,
+    "timeoutMs": 1800000,
+    "sandbox": {
+      "mode": "workspace-write",
+      "denied": false,
+      "enforcement": "full"
+    },
+    "stdout": {
+      "bytes": 399,
+      "sha256": "fee17cf651c143f552d62dbe74b60a8b51b818f70a5c1e7df30112a24a2737d4",
+      "truncated": false
+    },
+    "stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "truncated": false
+    }
+  },
+  "previews": [
+    {
+      "path": "risk11/baseline.csv",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 46009
+    },
+    {
+      "path": "risk11/buy_pool.csv",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 19020
+    },
+    {
+      "path": "risk11/change_audit.csv",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 99
+    },
+    {
+      "path": "risk11/contributions.csv",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 6764
+    },
+    {
+      "path": "risk11/coverage.csv",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 297
+    },
+    {
+      "path": "risk11/intervals.csv",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 50
+    },
+    {
+      "path": "risk11/meta.json",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 2153
+    },
+    {
+      "path": "risk11/nav.csv",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 3762
+    },
+    {
+      "path": "risk11/next_open.csv",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 14653
+    },
+    {
+      "path": "risk11/orders.csv",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 18514
+    },
+    {
+      "path": "risk11/quarterly.csv",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 843
+    },
+    {
+      "path": "risk11/report.html",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 27703
+    },
+    {
+      "path": "risk11/report.json",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 4193
+    },
+    {
+      "path": "risk11/report.md",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 1898
+    },
+    {
+      "path": "risk11/risk_pool.csv",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 1116
+    },
+    {
+      "path": "risk11/sources.json",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 6237
+    },
+    {
+      "path": "risk11/timing.csv",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 193
+    },
+    {
+      "path": "risk11/windows.csv",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 3306
+    }
+  ],
+  "stored": {
+    "provider": "sessionPersistence.readRaw",
+    "rows": 5,
+    "sha256": "b5d1347642de29bb11b2f7805c4af8511ea2f9a11b49a5cedac20fdeb5399a06",
+    "bytes": 832,
+    "excerpt_sha256": "a960cb50dcdd9be307b03465f2ae9cac63851dd2815857e3fe134b607667a76c"
+  },
+  "source_sha256": {
+    ".gitignore": "f90d749abe105d1d1bb1d01f973e2832a3ae20bd6f72da28823e734fe52ac9c7",
+    "LICENSE": "e57f1c320b8cf8798a7d2ff83a6f9e06a33a03585f6e065fea97f1d86db84052",
+    "README.en.md": "02aa5f01b6bd2a4d77547c93991d527b56da628bf85971fa3f881df1ccac52d8",
+    "README.md": "147b06240daf79bc67abd46f6c881e49714c6abd53ff3af03d17f0b3f2482be1",
+    "SKILL.md": "1d1a3fe4548bcce024ba1644afbf0fff2a90a9f17248d0ab478ce8ebacb6c43e",
+    "agents/openai.yaml": "0930cdf8e0dc7a0c383f720a2aa0ddd5e6c609af22eb07d6d28acf77c6f61f5b",
+    "references/data.md": "71c1bb866b2df5971776cfbcbb8b91a0e1488fad17b6813e03d149c1fa2c31d6",
+    "references/decision.md": "b650aa039cbf891706f7f097792898ce08cb402c3cd57d661e8ca3691be28124",
+    "references/extension.md": "25b5f5590fcceac00d79e2b9b568ee8e03dc9328765cce4bb3da2830a3ac6133",
+    "references/freeze.md": "3bd5f3a4722078165d8e835594fd64a6dbbc376250757405233d9c78e835e712",
+    "references/supplement.md": "d3cd8f1807fcf9339bc821919211f0eb136601ce43478dc68b62370ef4b2cf7b",
+    "requirements.txt": "0e19c5b9a5dcba89e043fbc6065e6fb787a1f0bd7cfaf401ad9ef8f121008233",
+    "scripts/check.py": "9b6e418c8b4150c42a61f9a54469f18f190874ef687a7f154ddc77a178101c07",
+    "scripts/disclosure.py": "a174357401116d2a1bdc25c313b4aae6b0dc7b9bea0c0b7fbbc209ef2fc91538",
+    "scripts/inputs.py": "66d01f8cf47d305656156f1f67c1d55c8ec16609e3a909faedbd3f8023666f4e",
+    "scripts/ledger.py": "9ee82ed1343293d54ea8c26dc7e47061a1c98ca2047e63f7fff8a387a8ae8f7f",
+    "scripts/panda_cn.py": "1ebc31b9fdea8b29f862418b9d72e8ae917e4eb509b7d0ae6610a5ab30f2e424",
+    "scripts/reading.py": "04bf81289837cc19c86b911da0cddcacb2696198bda059287f5e000ffc9ba315",
+    "scripts/report.css": "f5e7d1b01fdec60635a2ebbd7fa2e0bc4cdcad0b359920d56c1d03cecff3cebd",
+    "scripts/report.py": "54a647c0e127c77909813d61dedb2136ccb0048bb291c927f8426e2120dcb81e",
+    "scripts/run.py": "e6f3aae7dae70516d823c3f9eb5c2138fa585a2b5adb397532dd34ffa4d1d5cc",
+    "scripts/signals.py": "cdc1f35e8ad735a7f93aa05476e54356a9a72f28b62b3573ca43d5d971051db4",
+    "scripts/supplement.py": "47845d944889e471b4aeccb29570c4255a29fbf1e0a38c67ea06779452b18316",
+    "tests/test_extension.py": "a6ca3ccbe0c8ac822e8381af9e585ae3c621d50e3b1d499c02d80623105cedd5",
+    "tests/test_ledger.py": "c9da8f3544bc97f5b6042b295114925e4aab8399e7fe647890b9261cc0c7756c",
+    "tests/test_review.py": "4ac78f90c0b3f388c15bb440db3c10d43e0915c590e4f08797f5a5a4177bd431",
+    "tests/test_signals.py": "4d094d940dd473c75128ca1e2e51f43e42ee5fc5fbd2b170ac120f7aa9ce17c9"
+  },
+  "output_sha256": {
+    "baseline.csv": "d03fd306c7e4331bef5665fb833cb95547cb7fdfe718a9b1e1c86a5d3f261257",
+    "buy_pool.csv": "d1696b2aefac02bb29ce4e12dc0dc6724333efcb313493f5f8749838b2d4d262",
+    "change_audit.csv": "bf8400e5be6fc68879197f177d8ede0c7094e90b85e080ff84dd4b34c44e9042",
+    "contributions.csv": "08c1b095f25fc7743a0b44c936658f312c83acad830219508cd683ffa4e7e7d4",
+    "coverage.csv": "4c1e3e326b821ad02803ce3baf254404a68b4e97d53fb3c6be4bb7a08915c15b",
+    "intervals.csv": "0971983bc9d3f7a5ea9288c40cea12fae017b8c0d25f7ef18ef1c74b161545b6",
+    "meta.json": "2d9b21888327aaf1d60edc80ebb9642d9281de9b9c0b9d22dd37ce0d3c089474",
+    "nav.csv": "60a221820fbb7f8107c695939a865920300e6bea2ab7ca0c40913cda5601cc9e",
+    "next_open.csv": "5489394bada51f16facf9ee641eec479a87cb8accb6124b14963e202dff54815",
+    "orders.csv": "611bf3310861509ce912b542bc3fd9bad60f9715338224fe9dcd3f0758795ef2",
+    "quarterly.csv": "d47350cc6d32fbcaa7e95d5520a07115c071e466e0d940d75706585ed82c4acd",
+    "report.html": "96865f492c224964345a6ac867c9924fbb393ca4b256160d08329e87ce8efe1a",
+    "report.json": "3c99be3212dc66b4260b05240a669c8791a6de1ceff4bfcf60253ba3257ad37c",
+    "report.md": "8d4aed09ce55079c5527a84efe9aadf20cb2b28b75c935760e0326578ba7c133",
+    "risk_pool.csv": "1d85803fa9da2f920b88e7852b8ac3d1592b20da14e3c9f9d1e38ca2a0a5a7ee",
+    "sources.json": "bc232ebc1728ff17b9a822d0f293e9a602a70afdf7c5cc20c0f605a60acd8005",
+    "timing.csv": "998b49288383d65737c8e871b827ae26967289f96a4889c6e181cdf0d80839ce",
+    "windows.csv": "80c1389d45e5d734eb34daf70a2b1420c09d14d87a868e23211796febcdab49e"
+  }
+}

@@ -1,6 +1,6 @@
 # Quarterly mutual fund holdings tracker for China A shares
 
-[中文](README.md) · Community project v1.1.0 for QuantSkills task TS202612070DFBE2. Research only. No broker connection or investment advice.
+[中文](README.md) · [Historical verification](examples/sample_out/report.md) · [Evidence](EVIDENCE_INDEX.md) · Community project v1.1.0 for QuantSkills task TS202612070DFBE2. Research only. No broker connection or investment advice.
 
 Load the complete directory as a local QuantStudio Skill. Use a writable Python 3.12 environment with requirements.txt installed. Configure domestic PandaData credentials outside the workspace and the form. Choose a daily review or verification through 2026-12-29. From the parent directory, run the following with that environment active.
 

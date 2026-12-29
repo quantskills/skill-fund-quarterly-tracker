@@ -1,0 +1,93 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <link rel="icon" href="data:,"><title>公募季报交易跟踪 · 2026Q3</title><style>:root{--ink:#162e2c;--jade:#006a60;--paper:#f7f6ef;--line:#d9ded6;--muted:#526765;--rust:#9e4a1c}
+*{box-sizing:border-box}
+body{margin:0;background:#e9eee9;color:var(--ink);font:15px/1.7 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1300px;margin:auto;background:#fcfdf9;padding:0 clamp(18px,4vw,56px) 28px}
+header,.hero,.strap,.legend,header strong{display:flex;align-items:center}
+header{justify-content:space-between;gap:15px;padding:19px 0;font-size:14px;color:var(--muted);letter-spacing:.02em}
+header strong{font-size:20px;color:var(--ink);gap:12px;font-family:"Songti SC","STSong",serif}
+.mark{display:grid;place-items:center;background:var(--jade);color:white;width:31px;height:31px;font-size:21px}
+.hero{justify-content:space-between;gap:24px;color:#fff;background:#103d38;padding:30px clamp(20px,3.2vw,46px);border-top:4px solid #00a38e}
+.over,.caption{color:#9de8d9;font-weight:600;font-size:13px;letter-spacing:.09em}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:"Songti SC","STSong","SimSun",serif;line-height:1.28;text-wrap:balance}
+h1{font-size:clamp(26px,3.4vw,44px);margin:9px 0}
+.hero p{color:#e0f0ef;margin:0}
+.stat{display:flex;text-align:center;flex-shrink:0;font-size:13px;line-height:1.5;color:#d4ebe6}
+.stat div{border-left:1px solid #518079;padding:2px 27px}
+.stat b{display:block;color:#fff;font:normal 44px/1.2 Georgia,serif}
+.strap{gap:20px;padding:13px clamp(20px,3.2vw,46px);background:#f8ebd9;color:#72380e}
+.strap b{white-space:nowrap}
+section{padding:32px 0;border-bottom:1px solid var(--line)}
+.caption{color:var(--jade);margin-bottom:7px}
+h2{font-size:clamp(23px,2.2vw,31px)}
+h3{font-size:18px;margin:18px 0 10px}
+p{margin:10px 0;color:#304947;max-width:82em}
+.quiet,small,footer{color:var(--muted);font-size:13px;font-weight:400}
+small{margin-left:8px}
+em{display:inline-block;height:14px;width:4px;margin-right:9px;background:var(--jade)}
+em.rust{background:var(--rust)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:0 26px}
+.split>div{min-width:0}
+.scroll{overflow-x:auto;overscroll-behavior-inline:contain}
+table{border-collapse:collapse;width:100%;text-align:right;white-space:nowrap;margin:0;font-size:14px}
+th{font-weight:500;color:var(--muted);font-size:13px;background:#eff3ee;border-top:1px solid var(--line)}
+th,td{border-bottom:1px solid #dfe6de;padding:9px 12px}
+th:first-child,td:first-child{text-align:left;font-weight:600}
+td{font-family:Menlo,Consolas,"PingFang SC","Microsoft YaHei",sans-serif}
+tr:hover{background:#f2f5ed}
+.pool th,.pool td{font-size:12px;padding:8px 4px}
+.pool td:nth-child(2),.pool th:nth-child(2){text-align:left;font-size:13px;font-weight:600}
+.pool td:first-child{color:var(--muted);font-weight:400}
+.pool td:nth-child(3){color:var(--muted);font-size:11px}
+.windows tr:nth-child(2){background:#e7f3ed;font-weight:600}
+.note{padding:12px 16px;background:#f8f1e4;color:#69451f;border-left:3px solid #b47033}
+details{padding:14px 0 6px;margin-top:12px;border-top:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;color:var(--jade)}
+summary:hover,summary:focus-visible{color:#984b20}
+details[open] summary{margin-bottom:15px}
+.legend{flex-wrap:wrap;gap:5px 23px;font-size:13px}
+.legend i{display:inline-block;margin-right:7px;width:14px;height:3px;vertical-align:middle}
+svg{display:block;width:100%;min-width:570px;fill:var(--muted);font:13px Menlo,monospace}
+footer{padding-top:20px;overflow-wrap:anywhere}
+@media(max-width:1090px){.split{grid-template-columns:minmax(0,1fr)}.pool th,.pool td{padding:8px 7px;font-size:13px}.stat div{padding:2px 17px}}
+@media(max-width:760px){body{font-size:14px}.hero{align-items:flex-start;flex-direction:column;gap:18px}.stat{width:100%;text-align:left}.stat div{width:50%;padding:0 14px}.stat b{font-size:34px}header{font-size:12px;gap:7px;align-items:flex-start;flex-direction:column;padding:13px 0}header strong{font-size:18px}.strap{gap:10px;align-items:baseline}.caption{font-size:12px}.hero{padding:20px}.quiet{font-size:12px}section{padding:24px 0}h3{font-size:16px}.scroll{padding-bottom:4px}th,td{padding:7px 9px}.pool th,.pool td{font-size:12px;padding:7px 5px}.legend{gap:3px 12px}.pool td:nth-child(2),.pool th:nth-child(2){font-size:12px}}
+@media print{body,main{background:#fff}main{padding:0}.hero,.strap{print-color-adjust:exact;-webkit-print-color-adjust:exact}.split{display:block}table,svg,details,.hero,h2,h3{break-inside:avoid}h2,h3{break-after:avoid}.scroll{overflow:visible}th,td{padding:6px;font-size:11px}}
+@media(max-width:600px){.upcoming th,.upcoming td{padding:7px 3px;font-size:11px}.pool table{min-width:0}.pool td:nth-child(3),.pool th:nth-child(3){display:none}.pool td,.pool th{padding:7px 2px;font-size:11px}.pool td:nth-child(2),.pool th:nth-child(2){font-size:11px}.pool td:first-child,.pool th:first-child{display:none}.stat div{display:flex;gap:8px;align-items:center}.stat b{font-size:28px}.stat{font-size:12px}}
+nav{display:flex;gap:9px 25px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:14px 0;font-size:14px}
+nav a{color:var(--jade);text-decoration:underline;text-underline-offset:4px;font-weight:550}
+nav a:hover,nav a:focus-visible{color:var(--rust)}
+#state{border-top:1px solid var(--line);margin-top:25px;padding-top:5px}
+#state details:last-child .scroll{max-height:440px}
+#state details:last-child th{position:sticky;top:0}
+#study .note,#decisions .note{max-width:none}
+#study td,#decisions td{font-size:13px}
+@media(max-width:600px){nav{font-size:13px;gap:8px 14px}#state td,#state th,#study td,#study th,#decisions td,#decisions th{font-size:12px;padding:8px 6px}}
+figure{background:#f0f5f0;padding:15px 22px 20px;margin:16px 0 24px}
+figure h3{margin-top:0}
+.bar{display:grid;grid-template-columns:68px 60px 1fr 78px;align-items:center;gap:10px;font-size:14px;line-height:1.9}
+.bar>div{position:relative;height:100%;background:linear-gradient(90deg,transparent 49.9%,#879b93 49.9%,#879b93 50.1%,transparent 50.1%)}
+.bar i{position:absolute;height:13px;top:calc(50% - 6.5px);min-width:1px}
+.bar small{margin:0}
+.bar b{text-align:right;font-family:Menlo,monospace}
+@media(max-width:600px){figure{padding:14px 10px}.bar{grid-template-columns:51px 40px 1fr 60px;gap:4px}.bar,.bar small{font-size:12px}}
+</style></head><body>
+    <main><header><strong><span class="mark">季</span>公募季报交易跟踪</strong><span>单季跟踪 &nbsp; / &nbsp; 2026-10-24</span></header>
+    <div class="hero"><div><div class="over">2026Q3 &nbsp; · &nbsp; 2026-10-26 开盘</div>
+    <h1>10 只开盘候选，0 只新增预警</h1><p>本次新增另有 11 只仅观察、0 只冲突留现金。</p></div><div class="stat"><div><b>21</b>绩优新进</div><div><b>0</b>减仓预警</div></div></div>
+    <div class="strap"><b>研究判断</b><span>本期仅跟踪清单和单季试算，使用验证模式查历史结论。</span></div>
+    <nav><a href="#pools">季度清单</a><a href="#state">披露时涨幅</a></nav><section id="pools"><div class="caption">01 &nbsp; / &nbsp; 逐日披露 · 2026Q3 累计</div>
+    <h2>哪些股票进入跟踪范围？</h2><p>可配对 144 个组合，上季去重后 3,877 个，业绩可评 3,644 个，绩优 911 个。 业绩截面 2026-09-30，最后配对披露日 2026-10-24。</p>
+    <h3>下一开盘优先复核</h3><div class="scroll upcoming" tabindex="0"><table><thead><tr><th scope="col">股票</th><th scope="col">代码</th><th scope="col">触发</th><th scope="col">票数</th><th scope="col">动作</th></tr></thead><tbody><tr><td>潍柴动力</td><td>000338.SZ</td><td>10-23</td><td>2</td><td>开盘候选</td></tr><tr><td>中国动力</td><td>600482.SH</td><td>10-23</td><td>2</td><td>开盘候选</td></tr><tr><td>太阳纸业</td><td>002078.SZ</td><td>10-23</td><td>2</td><td>开盘候选</td></tr><tr><td>沪电股份</td><td>002463.SZ</td><td>10-23</td><td>2</td><td>开盘候选</td></tr><tr><td>京东方A</td><td>000725.SZ</td><td>10-23</td><td>2</td><td>开盘候选</td></tr><tr><td>星网锐捷</td><td>002396.SZ</td><td>10-23</td><td>2</td><td>开盘候选</td></tr><tr><td>药明康德</td><td>603259.SH</td><td>10-24</td><td>3</td><td>开盘候选</td></tr><tr><td>天孚通信</td><td>300394.SZ</td><td>10-24</td><td>3</td><td>开盘候选</td></tr><tr><td>星源材质</td><td>300568.SZ</td><td>10-24</td><td>3</td><td>开盘候选</td></tr><tr><td>凯莱英</td><td>002821.SZ</td><td>10-24</td><td>2</td><td>开盘候选</td></tr></tbody></table></div><p class="quiet">最多展示 16 项，完整新增见 next_open.csv。候选仅供模拟，复核不等于卖出。</p><div class="split"><div><h3><em></em>绩优新进 <small>最早触发的十只</small></h3><div class="scroll pool" tabindex="0"><table><thead><tr><th scope="col">序</th><th scope="col">股票</th><th scope="col">代码</th><th scope="col">绩优 / 全部</th><th scope="col">触发</th><th scope="col">开盘</th><th scope="col">当前状态</th></tr></thead><tbody><tr><td>1</td><td>潍柴动力</td><td>000338.SZ</td><td>2 / 2</td><td>10-23</td><td>10-26</td><td>开盘候选</td></tr><tr><td>2</td><td>中国动力</td><td>600482.SH</td><td>2 / 2</td><td>10-23</td><td>10-26</td><td>开盘候选</td></tr><tr><td>3</td><td>太阳纸业</td><td>002078.SZ</td><td>2 / 2</td><td>10-23</td><td>10-26</td><td>开盘候选</td></tr><tr><td>4</td><td>沪电股份</td><td>002463.SZ</td><td>2 / 3</td><td>10-23</td><td>10-26</td><td>开盘候选</td></tr><tr><td>5</td><td>京东方A</td><td>000725.SZ</td><td>2 / 2</td><td>10-23</td><td>10-26</td><td>开盘候选</td></tr><tr><td>6</td><td>星网锐捷</td><td>002396.SZ</td><td>2 / 2</td><td>10-23</td><td>10-26</td><td>开盘候选</td></tr><tr><td>7</td><td>药明康德</td><td>603259.SH</td><td>3 / 8</td><td>10-24</td><td>10-26</td><td>开盘候选</td></tr><tr><td>8</td><td>天孚通信</td><td>300394.SZ</td><td>3 / 8</td><td>10-24</td><td>10-26</td><td>开盘候选</td></tr><tr><td>9</td><td>星源材质</td><td>300568.SZ</td><td>3 / 3</td><td>10-24</td><td>10-26</td><td>开盘候选</td></tr><tr><td>10</td><td>凯莱英</td><td>002821.SZ</td><td>2 / 3</td><td>10-24</td><td>10-26</td><td>开盘候选</td></tr></tbody></table></div>
+    <p class="quiet">至少两只绩优组合新进前十，单只基金权重不低于 3%。此前可能已小额持有。</p></div>
+    <div><h3><em class="rust"></em>拥挤减仓 <small>最早触发的十只</small></h3><p class="quiet">截至当日，尚无符合条件的记录。</p>
+    <p class="quiet">上季至少十只持有。股数降两成且权重降 0.5 个百分点的组合至少三只，且占上季持有数一成以上。</p></div></div>
+    <div id="state"><h3>披露时，股价已经走了多远？</h3><p>本季绩优新进中，触发前 250 日已翻倍 0 只，公募覆盖高 14 只，两者同时出现 0 只。涨幅缺数 2 只。</p>
+    <p class="quiet">覆盖指上季持有该股的代表组合占全部合格代表的比例，达到 1% 记为高。按触发日或此前最近交易日收盘计算。季末以来涨幅和过去 250 个交易日涨幅都无法反推基金成本，标签不改变模拟名额。</p><details open><summary>下一开盘新增 · 最多展示 10 条</summary><div class="scroll " tabindex="0"><table><thead><tr><th scope="col">股票</th><th scope="col">代码</th><th scope="col">池</th><th scope="col">观察收盘</th><th scope="col">季末以来</th><th scope="col">过去 250 日</th><th scope="col">上季覆盖</th><th scope="col">状态</th></tr></thead><tbody><tr><td>潍柴动力</td><td>000338.SZ</td><td>新进</td><td>2026-10-23</td><td>-12.25%</td><td>+60.02%</td><td>1.93%</td><td>未翻倍 · 高覆盖</td></tr><tr><td>中国动力</td><td>600482.SH</td><td>新进</td><td>2026-10-23</td><td>-4.60%</td><td>+42.11%</td><td>1.57%</td><td>未翻倍 · 高覆盖</td></tr><tr><td>太阳纸业</td><td>002078.SZ</td><td>新进</td><td>2026-10-23</td><td>-5.84%</td><td>-7.51%</td><td>1.13%</td><td>未翻倍 · 高覆盖</td></tr><tr><td>沪电股份</td><td>002463.SZ</td><td>新进</td><td>2026-10-23</td><td>-7.65%</td><td>+52.57%</td><td>7.09%</td><td>未翻倍 · 高覆盖</td></tr><tr><td>京东方A</td><td>000725.SZ</td><td>新进</td><td>2026-10-23</td><td>-13.81%</td><td>+20.96%</td><td>3.61%</td><td>未翻倍 · 高覆盖</td></tr><tr><td>星网锐捷</td><td>002396.SZ</td><td>新进</td><td>2026-10-23</td><td>-19.54%</td><td>+16.41%</td><td>0.08%</td><td>未翻倍 · 低覆盖</td></tr><tr><td>药明康德</td><td>603259.SH</td><td>新进</td><td>2026-10-23</td><td>-13.52%</td><td>+47.90%</td><td>8.80%</td><td>未翻倍 · 高覆盖</td></tr><tr><td>天孚通信</td><td>300394.SZ</td><td>新进</td><td>2026-10-23</td><td>-22.99%</td><td>+79.84%</td><td>4.57%</td><td>未翻倍 · 高覆盖</td></tr><tr><td>星源材质</td><td>300568.SZ</td><td>新进</td><td>2026-10-23</td><td>-19.19%</td><td>-8.43%</td><td>0.49%</td><td>未翻倍 · 低覆盖</td></tr><tr><td>凯莱英</td><td>002821.SZ</td><td>新进</td><td>2026-10-23</td><td>-22.48%</td><td>+39.90%</td><td>2.04%</td><td>未翻倍 · 高覆盖</td></tr></tbody></table></div></details><details><summary>展开本季两池的 21 条记录，可按股票名称或代码查找</summary><div class="scroll " tabindex="0"><table><thead><tr><th scope="col">股票</th><th scope="col">代码</th><th scope="col">池</th><th scope="col">观察收盘</th><th scope="col">季末以来</th><th scope="col">过去 250 日</th><th scope="col">上季覆盖</th><th scope="col">状态</th></tr></thead><tbody><tr><td>潍柴动力</td><td>000338.SZ</td><td>新进</td><td>2026-10-23</td><td>-12.25%</td><td>+60.02%</td><td>1.93%</td><td>未翻倍 · 高覆盖</td></tr><tr><td>中国动力</td><td>600482.SH</td><td>新进</td><td>2026-10-23</td><td>-4.60%</td><td>+42.11%</td><td>1.57%</td><td>未翻倍 · 高覆盖</td></tr><tr><td>太阳纸业</td><td>002078.SZ</td><td>新进</td><td>2026-10-23</td><td>-5.84%</td><td>-7.51%</td><td>1.13%</td><td>未翻倍 · 高覆盖</td></tr><tr><td>沪电股份</td><td>002463.SZ</td><td>新进</td><td>2026-10-23</td><td>-7.65%</td><td>+52.57%</td><td>7.09%</td><td>未翻倍 · 高覆盖</td></tr><tr><td>京东方A</td><td>000725.SZ</td><td>新进</td><td>2026-10-23</td><td>-13.81%</td><td>+20.96%</td><td>3.61%</td><td>未翻倍 · 高覆盖</td></tr><tr><td>星网锐捷</td><td>002396.SZ</td><td>新进</td><td>2026-10-23</td><td>-19.54%</td><td>+16.41%</td><td>0.08%</td><td>未翻倍 · 低覆盖</td></tr><tr><td>药明康德</td><td>603259.SH</td><td>新进</td><td>2026-10-23</td><td>-13.52%</td><td>+47.90%</td><td>8.80%</td><td>未翻倍 · 高覆盖</td></tr><tr><td>天孚通信</td><td>300394.SZ</td><td>新进</td><td>2026-10-23</td><td>-22.99%</td><td>+79.84%</td><td>4.57%</td><td>未翻倍 · 高覆盖</td></tr><tr><td>星源材质</td><td>300568.SZ</td><td>新进</td><td>2026-10-23</td><td>-19.19%</td><td>-8.43%</td><td>0.49%</td><td>未翻倍 · 低覆盖</td></tr><tr><td>凯莱英</td><td>002821.SZ</td><td>新进</td><td>2026-10-23</td><td>-22.48%</td><td>+39.90%</td><td>2.04%</td><td>未翻倍 · 高覆盖</td></tr><tr><td>西部矿业</td><td>601168.SH</td><td>新进</td><td>2026-10-23</td><td>-11.51%</td><td>+33.88%</td><td>1.11%</td><td>未翻倍 · 高覆盖</td></tr><tr><td>药石科技</td><td>300725.SZ</td><td>新进</td><td>2026-10-23</td><td>-19.06%</td><td>+12.54%</td><td>0.05%</td><td>未翻倍 · 低覆盖</td></tr><tr><td>思瑞浦</td><td>688536.SH</td><td>新进</td><td>2026-10-23</td><td>-18.08%</td><td>+58.94%</td><td>1.26%</td><td>未翻倍 · 高覆盖</td></tr><tr><td>招商银行</td><td>600036.SH</td><td>新进</td><td>2026-10-23</td><td>+1.24%</td><td>+9.77%</td><td>3.89%</td><td>未翻倍 · 高覆盖</td></tr><tr><td>中金黄金</td><td>600489.SH</td><td>新进</td><td>2026-10-23</td><td>-4.75%</td><td>-16.70%</td><td>0.72%</td><td>未翻倍 · 低覆盖</td></tr><tr><td>长鑫科技</td><td>688825.SH</td><td>新进</td><td>2026-10-23</td><td>-21.79%</td><td>—</td><td>0.00%</td><td>涨幅缺数</td></tr><tr><td>盛达资源</td><td>000603.SZ</td><td>新进</td><td>2026-10-23</td><td>-16.18%</td><td>-9.11%</td><td>0.13%</td><td>未翻倍 · 低覆盖</td></tr><tr><td>深信服</td><td>300454.SZ</td><td>新进</td><td>2026-10-23</td><td>+6.78%</td><td>+28.86%</td><td>0.67%</td><td>未翻倍 · 低覆盖</td></tr><tr><td>拓荆科技</td><td>688072.SH</td><td>新进</td><td>2026-10-23</td><td>-19.67%</td><td>+91.77%</td><td>6.37%</td><td>未翻倍 · 高覆盖</td></tr><tr><td>联讯仪器</td><td>688808.SH</td><td>新进</td><td>2026-10-23</td><td>-27.78%</td><td>—</td><td>2.37%</td><td>涨幅缺数</td></tr><tr><td>贵州茅台</td><td>600519.SH</td><td>新进</td><td>2026-10-23</td><td>+6.07%</td><td>-2.07%</td><td>9.54%</td><td>未翻倍 · 高覆盖</td></tr></tbody></table></div></details></div><details><summary>本季独立试算 · 未到期仅盯市</summary><div class="scroll " tabindex="0"><table><thead><tr><th scope="col">天数</th><th scope="col">名额</th><th scope="col">已买</th><th scope="col">已结</th><th scope="col">未平</th><th scope="col">待开</th><th scope="col">账户收益</th><th scope="col">进度</th></tr></thead><tbody><tr><td>10</td><td>10</td><td>0</td><td>0</td><td>0</td><td>10</td><td>—</td><td>待开盘</td></tr><tr><td>20</td><td>10</td><td>0</td><td>0</td><td>0</td><td>10</td><td>—</td><td>待开盘</td></tr><tr><td>60</td><td>10</td><td>0</td><td>0</td><td>0</td><td>10</td><td>—</td><td>待开盘</td></tr></tbody></table></div></details></section>
+    <section><div class="caption">使用边界</div>
+    <h3>只跟踪披露后可见的变化</h3>
+    <p>日期按北京时间。每季每池只模拟最早十个名额，每个子账户初始 5%，奇偶季度各用一组。首次开盘遇涨停或状态不明放弃买入，卖出受阻顺延。买卖分别计 10、15 bp，未模拟最小佣金、整手或冲击容量。</p>
+    <p>仅覆盖季后首月披露、上季达到权益配置门槛且连续两季有完整十只股票的场外基金。重合持仓去重是近似。未进前十不代表清仓。基金赎回、分拆和股价波动都可能影响判断。历史数据可能修订，无法核实当年每条入库时刻。</p>
+    <p class="quiet">在工作台查看 buy_pool.csv、risk_pool.csv 与 next_open.csv。逐笔执行见 orders.csv，时间顺序见 contributions.csv。结果仅供研究，历史回放不构成交易指令。</p></section>
+    <footer>PandaData 国内模块 &nbsp; / &nbsp; TS202612070DFBE2 &nbsp; / &nbsp; v1.1.0 &nbsp; / &nbsp; 输入 4c13736f277bb301</footer>
+    </main></body></html>

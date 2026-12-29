@@ -1,10 +1,14 @@
 # 公募基金季报“绩优新进重仓 + 拥挤减仓避雷”交易跟踪助手
 
-[English](README.en.md) · QuantSkills 社区项目 v1.1.0 · TS202612070DFBE2 · 研究用途，不构成投资建议，不自动下单。
+[English](README.en.md) · [披露日回放](examples/buy/report.md) · [减仓预警](examples/risk/report.md) · [历史检验](examples/sample_out/report.md) · [运行证据与校验](EVIDENCE_INDEX.md)
+
+QuantSkills 社区项目 v1.1.0 · TS202612070DFBE2 · 研究用途，不构成投资建议，不自动下单。
 
 季报披露后，先看哪些股票在下一次开盘首次满足条件，再查是哪几只基金触发。报告把尚可跟踪的名额、只观察的股票、已有持仓要复核的风险和过期事件分开。每次运行自动定位上个完整自然季度。季报披露期间可以每天收盘后重跑，不需改季度参数。
 
 **使用建议**　冻结历史检验没有确认可用持有窗口。可用作季报信息筛选和复核工具，不建议据此机械跟单。新进只表示这次进入持仓前十。两期股数与权重同时下降也可能受赎回等因素影响。
+
+![披露时的股价变化和公募持有覆盖](examples/screens/context.png)
 
 ## 季报跟买值得做吗？
 
@@ -29,11 +33,13 @@
 - **延迟跟买。** 全池首开入场与额外等 5、10 个交易日再持有 20 日的扣费事件均值为 +2.10%、+1.76%、+1.47%。相对中证500的超额反而提高，相对沪深300则下降。限制为每季最早十只时，等 10 日累计 +4.41%，仅 4 季改善。全池均值不能当作账户回报。
 - **改变一笔交易是否有用。** 跳过 48 个已翻倍名额后，账户累计 +4.59%，两季完全空仓。相对每季同等比例降低投入，选股额外贡献平均仅为每季 +0.20 个百分点。若持有期间遇预警便提前退出，20 笔中 12 笔更好，组合最大回撤降至 26.91%，累计收益降至 −11.73%。
 
+![各季度翻倍组相对未翻倍组的超额差，2024Q3 对均值影响最大](examples/screens/long.png)
+
 [扩展方案](references/extension.md)与[账户对照](references/decision.md)记录研究顺序。未用同一批已观察的结果重选阈值或更改默认交易。历史回放不保证未来结果。
 
 ## 在 QuantStudio 中加载
 
-1. 解压源码包，保留整个 skill-fund-quarterly-tracker 文件夹。将它放在工作区的 `quantskills-drafts/skill/` 下，在 [QuantStudio](https://github.com/quantskills/QuantStudio) 的技能创作入口选择已有草稿，让创作助手按原样保存为本地技能。核对声明、scripts、references 与 tests 都已包含。只粘贴声明将丢失计算程序。[版本 v1.1.0](https://github.com/quantskills/skill-fund-quarterly-tracker/tree/v1.1.0) 对应本次工作台实测源码。
+1. 可从 [v1.1.0 源码包](https://github.com/quantskills/skill-fund-quarterly-tracker/archive/refs/tags/v1.1.0.zip) 下载实测版本，解压后将目录名改为 `skill-fund-quarterly-tracker`，保留整个 skill-fund-quarterly-tracker 文件夹。将它放在工作区的 `quantskills-drafts/skill/` 下，在 [QuantStudio](https://github.com/quantskills/QuantStudio) 的技能创作入口选择已有草稿，让创作助手按原样保存为本地技能。核对声明、scripts、references 与 tests 都已包含。只粘贴声明将丢失计算程序。[版本 v1.1.0](https://github.com/quantskills/skill-fund-quarterly-tracker/tree/v1.1.0) 对应本次工作台实测源码。
 2. 在会话的可写工作区新建 Python 3.12 环境，安装 [requirements.txt](requirements.txt)。本次使用国内 panda-data 1.0.7、pandas 2.3.3、NumPy 1.26.4。SDK 登录缓存需可写，避免共用只读环境。账号从环境变量 PANDA_USERNAME、PANDA_PASSWORD 或用户自己的 ~/.pandadata/pandadata.env 中 DEFAULT_USERNAME、DEFAULT_PASSWORD 读取。也可用 PANDA_CREDENTIAL_FILE 指定已有文件的绝对路径。凭证不进入表单、源码或证据包。
 3. 在「我的创建」打开此技能，在会话表单填解释器绝对路径、方法、日期、工作区缓存和结果目录。选单季跟踪或冻结检验后应用并运行。查看本次实际输出中的 report.html。日期留空时北京时间 18 点后含当天，否则取前一自然日。若开盘已过，请勿按昨晚指令追买。已存在非空结果目录会自动产生子目录。
 4. 首次验证需要联网查询多季数据，时间取决于数据权限和响应速度。SDK 限额或超时后保留缓存，恢复后重新运行。复用历史块，在线重查交易日历与所需指数；正在披露的最近日期刷新持仓和行业。想排除历史修订影响请另用新缓存目录作比较。使用完保管好私有缓存，严禁公开上传。

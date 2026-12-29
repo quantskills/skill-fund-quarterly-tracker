@@ -1,0 +1,1 @@
+{"consistent": true, "mode": "verify", "as_of": "20261229", "input_sha256": "139d0348aa9b62c0db1b56c979dcdfaa67327e067689e95c95d7845212aa0992", "events": 19524, "votes": 3684, "closed_ledger_rows": 5201, "paths": 72, "verified_products": 40, "private_replay": true}

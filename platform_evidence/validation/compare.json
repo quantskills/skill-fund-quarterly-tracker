@@ -1,0 +1,84 @@
+{
+  "consistent": true,
+  "extension": {
+    "unchanged_original_files": 15,
+    "group_tests": 50,
+    "spread_tests": 25,
+    "counts_and_unresolved": {
+      "10": [
+        3020,
+        0
+      ],
+      "20": [
+        3020,
+        0
+      ],
+      "60": [
+        3020,
+        0
+      ],
+      "250": [
+        2074,
+        4
+      ],
+      "next_year": [
+        498,
+        2
+      ]
+    },
+    "wait_comparisons": 8,
+    "accounts": 6,
+    "early_exits": 20
+  },
+  "source_digest": "sha256:57ab154da0fd1c8160917b8f1caf97dcbfa8ecaf1dfcd64f5ed71b8a24cddd49",
+  "sessions": [
+    {
+      "name": "verify",
+      "day": "20261229",
+      "results": 42,
+      "live": [
+        "get_fund_holding_detail",
+        "get_fund_industry_allocation",
+        "get_fund_performance_metrics",
+        "get_fund_stock_portfolio_change",
+        "get_index_daily",
+        "get_stock_daily",
+        "get_stock_daily_pre",
+        "get_trade_cal"
+      ]
+    },
+    {
+      "name": "buy",
+      "day": "20261024",
+      "results": 18,
+      "live": [
+        "get_index_daily",
+        "get_stock_daily_pre",
+        "get_trade_cal"
+      ]
+    },
+    {
+      "name": "risk",
+      "day": "20261026",
+      "results": 18,
+      "live": [
+        "get_index_daily",
+        "get_stock_daily_pre",
+        "get_trade_cal"
+      ]
+    }
+  ],
+  "cutoff_counts": {
+    "20261024": 133,
+    "20261026": 413
+  },
+  "changed_stocks": 62,
+  "same_stock_other_open": 14,
+  "same_entry": 24,
+  "later_alarms": 21,
+  "same_day_as_entry": 6,
+  "first_ten_event_mean": -0.0161356930066835,
+  "remaining_event_mean": 0.022379625040200617,
+  "conflicts": 247,
+  "skip_effect": -0.0010008527381999976
+}

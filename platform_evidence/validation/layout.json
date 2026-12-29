@@ -1,0 +1,74 @@
+[
+  {
+    "file": "verify-1420",
+    "width": 1420,
+    "overflow": false,
+    "anchors": true,
+    "bars": 7,
+    "title": "下一开盘无新增信号"
+  },
+  {
+    "file": "verify-390",
+    "width": 390,
+    "overflow": false,
+    "anchors": true,
+    "bars": 7,
+    "title": "下一开盘无新增信号"
+  },
+  {
+    "file": "curve",
+    "width": 1400,
+    "overflow": false,
+    "anchors": true,
+    "bars": 7,
+    "title": "下一开盘无新增信号"
+  },
+  {
+    "file": "study",
+    "width": 1420,
+    "overflow": false,
+    "anchors": true,
+    "bars": 7,
+    "title": "下一开盘无新增信号"
+  },
+  {
+    "file": "account",
+    "width": 1420,
+    "overflow": false,
+    "anchors": true,
+    "bars": 7,
+    "title": "下一开盘无新增信号"
+  },
+  {
+    "file": "study-390",
+    "width": 390,
+    "overflow": false,
+    "anchors": true,
+    "bars": 7,
+    "title": "下一开盘无新增信号"
+  },
+  {
+    "file": "buy-390",
+    "width": 390,
+    "overflow": false,
+    "anchors": true,
+    "bars": 0,
+    "title": "10 只开盘候选，0 只新增预警"
+  },
+  {
+    "file": "context",
+    "width": 1420,
+    "overflow": false,
+    "anchors": true,
+    "bars": 0,
+    "title": "10 只开盘候选，0 只新增预警"
+  },
+  {
+    "file": "risk",
+    "width": 1420,
+    "overflow": false,
+    "anchors": true,
+    "bars": 0,
+    "title": "0 只开盘候选，3 只新增预警"
+  }
+]

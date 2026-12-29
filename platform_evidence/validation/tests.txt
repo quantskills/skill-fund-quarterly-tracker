@@ -1,0 +1,54 @@
+test_250_requires_all_same_quarter_signals (test_extension.DisclosureTests.test_250_requires_all_same_quarter_signals) ... ok
+test_alarm_on_purchase_date_waits_a_day (test_extension.DisclosureTests.test_alarm_on_purchase_date_waits_a_day) ... ok
+test_boundaries (test_extension.DisclosureTests.test_boundaries) ... ok
+test_calendar_year_is_by_signal_and_deduplicated (test_extension.DisclosureTests.test_calendar_year_is_by_signal_and_deduplicated) ... ok
+test_context_keeps_the_frozen_actions (test_extension.DisclosureTests.test_context_keeps_the_frozen_actions) ... ok
+test_leave_one_out_is_not_point_estimate (test_extension.DisclosureTests.test_leave_one_out_is_not_point_estimate) ... ok
+test_missing_prior_close_is_unknown (test_extension.DisclosureTests.test_missing_prior_close_is_unknown) ... ok
+test_paired_groups_use_only_common_quarters (test_extension.DisclosureTests.test_paired_groups_use_only_common_quarters) ... ok
+test_parallel_periods_are_years_only_for_calendar_test (test_extension.DisclosureTests.test_parallel_periods_are_years_only_for_calendar_test) ... ok
+test_skip_is_cash_and_wait_changes_both_dates (test_extension.DisclosureTests.test_skip_is_cash_and_wait_changes_both_dates) ... ok
+test_unresolved_never_counts_as_flat (test_extension.DisclosureTests.test_unresolved_never_counts_as_flat) ... ok
+test_wait_blocked_buys_keep_cash (test_extension.DisclosureTests.test_wait_blocked_buys_keep_cash) ... ok
+test_wait_has_distinct_price_and_equal_exit_control (test_extension.DisclosureTests.test_wait_has_distinct_price_and_equal_exit_control) ... ok
+test_wait_selection_is_explicit (test_extension.DisclosureTests.test_wait_selection_is_explicit) ... ok
+test_weekend_label_excludes_monday_and_has_known_denominator (test_extension.DisclosureTests.test_weekend_label_excludes_monday_and_has_known_denominator) ... ok
+test_asof_no_future (test_ledger.Ledger.test_asof_no_future) ... ok
+test_blocked_exit_remains_marked (test_ledger.Ledger.test_blocked_exit_remains_marked) ... ok
+test_ci_deterministic (test_ledger.Ledger.test_ci_deterministic) ... ok
+test_cost_cash_and_alignment (test_ledger.Ledger.test_cost_cash_and_alignment) ... ok
+test_cost_sensitivity (test_ledger.Ledger.test_cost_sensitivity) ... ok
+test_delayed_sell_synchronizes_indexes (test_ledger.Ledger.test_delayed_sell_synchronizes_indexes) ... ok
+test_first_open_no_chasing (test_ledger.Ledger.test_first_open_no_chasing) ... ok
+test_full_common_horizon (test_ledger.Ledger.test_full_common_horizon) ... ok
+test_halt_and_limit (test_ledger.Ledger.test_halt_and_limit) ... ok
+test_missing_entry (test_ledger.Ledger.test_missing_entry) ... ok
+test_pending_no_invented_exit (test_ledger.Ledger.test_pending_no_invented_exit) ... ok
+test_replay_refuses_tampered_request (test_ledger.Ledger.test_replay_refuses_tampered_request) ... ok
+test_two_sleeves_and_no_reuse (test_ledger.Ledger.test_two_sleeves_and_no_reuse) ... ok
+test_veto_keeps_cash (test_ledger.Ledger.test_veto_keeps_cash) ... ok
+test_bad_date (test_review.LocalReview.test_bad_date) ... ok
+test_empty_day_report (test_review.LocalReview.test_empty_day_report) ... ok
+test_no_decision_without_ten_quarters (test_review.LocalReview.test_no_decision_without_ten_quarters) ... ok
+test_status_uses_no_unadjusted_prices (test_review.LocalReview.test_status_uses_no_unadjusted_prices) ... ok
+test_unsafe_csv_text (test_review.LocalReview.test_unsafe_csv_text) ... ok
+test_duplicate_share_class (test_signals.Signals.test_duplicate_share_class) ... ok
+test_earliest_version (test_signals.Signals.test_earliest_version) ... ok
+test_future_metrics_rejected (test_signals.Signals.test_future_metrics_rejected) ... ok
+test_incomplete_or_ambiguous (test_signals.Signals.test_incomplete_or_ambiguous) ... ok
+test_independent_of_later_report (test_signals.Signals.test_independent_of_later_report) ... ok
+test_later_cut_cannot_revoke_entry (test_signals.Signals.test_later_cut_cannot_revoke_entry) ... ok
+test_missing_is_not_sale (test_signals.Signals.test_missing_is_not_sale) ... ok
+test_no_semiannual_or_wrong_period (test_signals.Signals.test_no_semiannual_or_wrong_period) ... ok
+test_perf_universe_fixed (test_signals.Signals.test_perf_universe_fixed) ... ok
+test_prior_sector_gate (test_signals.Signals.test_prior_sector_gate) ... ok
+test_same_day_risk_priority (test_signals.Signals.test_same_day_risk_priority) ... ok
+test_share_and_weight (test_signals.Signals.test_share_and_weight) ... ok
+test_waiting (test_signals.Signals.test_waiting) ... ok
+test_weekend (test_signals.Signals.test_weekend) ... ok
+test_weekend_second_vote (test_signals.Signals.test_weekend_second_vote) ... ok
+
+----------------------------------------------------------------------
+Ran 49 tests in 0.527s
+
+OK

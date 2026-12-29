@@ -1,0 +1,2 @@
+{"type":"session","version":0,"id":"85f8b5f9-c6a1-473d-864d-d788ac5966a3","createdAt":1798571292916,"cwd":"<WORKSPACE>","delegationDepth":0,"agentPreset":"standard"}
+{"type":"quantskills/session-bound","seq":3,"time":1798571292980,"data":{"assetId":"skill-fund-quarterly-tracker","versionId":"skill-fund-quarterly-tracker@5514fe164c8ade73ae249bd93d47c7e6362a2769","commit":"5514fe164c8ade73ae249bd93d47c7e6362a2769","treeDigest":"sha256:57ab154da0fd1c8160917b8f1caf97dcbfa8ecaf1dfcd64f5ed71b8a24cddd49"}}
