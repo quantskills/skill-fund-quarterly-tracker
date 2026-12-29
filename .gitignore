@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+fund_cache/
+fund_out/
+*.env
+.env*
+.panda-env/
+user.json
+fund-work/
+*.csv.gz
